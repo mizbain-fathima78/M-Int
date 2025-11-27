@@ -1,0 +1,10 @@
+/venv
+.python-version
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.vscode/
+sample_images/
+sample_requests/
+debug_outputs/
