@@ -1,3 +1,8 @@
 from . import schema, visual, supplemental, decision
 
-PLUGIN_NAME = "drinkwise"
+PLUGIN = {
+    "schema": schema,
+    "visual": visual,
+    "supplemental": supplemental,
+    "decision": decision,
+}
