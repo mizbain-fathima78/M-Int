@@ -1,0 +1,59 @@
+[
+  {
+    "request_id": "84728aa9-754c-452d-80d6-26c5b507dce9",
+    "status": "AUTHENTIC",
+    "score": 0.07,
+    "aggregated_score": 0.07,
+    "aggregated_status": "AUTHENTIC",
+    "models_used_for_aggregation": 1,
+    "models": [
+      {
+        "name": "rd-elm-img",
+        "status": "NOT_AVAILABLE",
+        "score": 0.0
+      },
+      {
+        "name": "rd-oak-img",
+        "status": "NOT_AVAILABLE",
+        "score": 0.0
+      },
+      {
+        "name": "rd-pine-img",
+        "status": "NOT_AVAILABLE",
+        "score": 0.0
+      },
+      {
+        "name": "rd-cedar-img",
+        "status": "NOT_AVAILABLE",
+        "score": 0.0
+      },
+      {
+        "name": "rd-context-img",
+        "status": "AUTHENTIC",
+        "score": 0.07
+      },
+      {
+        "name": "rd-img-ensemble",
+        "status": "NOT_AVAILABLE",
+        "score": 0.0
+      }
+    ],
+    "metadata": {
+      "file_name": "eg15.jpg",
+      "file_path": "C:\\Users\\AAK\\Downloads\\images\\eg15.jpg",
+      "file_size_bytes": 134156,
+      "mime_type": "image/jpeg",
+      "image_width": 1200,
+      "image_height": 900,
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "author": null,
+      "camera_make": null,
+      "camera_model": null,
+      "captured_at": null,
+      "exif": {},
+      "modified_at": "2025-11-12T20:16:44.485278"
+    },
+    "file_path": "C:\\Users\\AAK\\Downloads\\images\\eg15.jpg"
+  }
+]

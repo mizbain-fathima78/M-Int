@@ -1,0 +1,53 @@
+{
+  "requests": [
+    {
+      "domain": "onlycars",
+      "payload": {
+        "listing_id": "TEST-12345",
+        "seller_notes": "Car is in excellent condition, second owner. Insurance valid for 10 months.",
+        "images": [
+          {
+            "id": "1",
+            "path": "D:/M-INT/images/eg1.jpg"
+          },
+          {
+            "id": "2",
+            "path": "D:/M-INT/images/eg2.jpg"
+          },
+          {
+            "id": "3",
+            "path": "D:/M-INT/images/eg3.jpg"
+          },
+          {
+            "id": "5",
+            "path": "D:/M-INT/images/eg4.jpg"
+          },
+          {
+            "id": "6",
+            "path": "D:/M-INT/images/eg5.jpg"
+          },
+          {
+            "id": "7",
+            "path": "D:/M-INT/images/eg6.jpg"
+          },
+          {
+            "id": "8",
+            "path": "D:/M-INT/images/eg7.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "domain": "drinkwise",
+      "payload": {
+        "url": "https://drinkwise.org.au/campaigns/schoolies/"
+      }
+    },
+    {
+      "domain": "drinkwise",
+      "payload": {
+        "url": "https://drinkwise.org.au/campaigns/its-okay-to-say-nay/"
+      }
+    }
+  ]
+}
