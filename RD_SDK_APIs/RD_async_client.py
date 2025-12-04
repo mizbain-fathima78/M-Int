@@ -1,6 +1,14 @@
 import asyncio
 import httpx
-from constants import DEFAULT_API_ENDPOINT, API_PATHS, DEFAULT_TIMEOUT, DEFAULT_POLLING_INTERVAL, DEFAULT_MAX_ATTEMPTS
+import mimetypes
+# from constants import DEFAULT_API_ENDPOINT, API_PATHS, DEFAULT_TIMEOUT, DEFAULT_POLLING_INTERVAL, DEFAULT_MAX_ATTEMPTS
+from realitydefender.core.constants import (
+    DEFAULT_API_ENDPOINT,
+    API_PATHS,
+    DEFAULT_TIMEOUT,
+    DEFAULT_POLLING_INTERVAL,
+    DEFAULT_MAX_ATTEMPTS
+)
 
 class RealityDefenderAsyncClient:
 
@@ -17,13 +25,24 @@ class RealityDefenderAsyncClient:
         async with httpx.AsyncClient(timeout=DEFAULT_TIMEOUT / 1000) as client:
             response = await client.request(method, url, headers=self.headers, json=json)
             response.raise_for_status()
+            print("REQUEST URL:", url)
+            print("PAYLOAD:", json)
+            print("HEADERS:", self.headers)
+
             return response.json()
 
     # -----------------------
     # SIGNED URL API
     # -----------------------
+    
     async def get_signed_url(self, filename: str):
-        payload = {"filename": filename}
+        mime, _ = mimetypes.guess_type(filename)
+
+        # payload = {"filename": filename}
+        payload = {
+        "file_name": filename,
+        "content_type": mime or "application/octet-stream"
+        }
 
         return await self._request(
             "POST",
